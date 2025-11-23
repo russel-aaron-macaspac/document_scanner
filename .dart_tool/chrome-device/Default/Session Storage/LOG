@@ -1,0 +1,14 @@
+2025/11/23-13:17:50.517 1f8cc Creating DB C:\Users\Macaspac\AppData\Local\Temp\flutter_tools.b4acd730\flutter_tools_chrome_device.64077b81\Default\Session Storage since it was missing.
+2025/11/23-13:17:50.539 1f8cc Reusing MANIFEST C:\Users\Macaspac\AppData\Local\Temp\flutter_tools.b4acd730\flutter_tools_chrome_device.64077b81\Default\Session Storage/MANIFEST-000001
+2025/11/23-13:21:33.018 1f8d8 Level-0 table #5: started
+2025/11/23-13:21:33.024 1f8d8 Level-0 table #5: 61786 bytes OK
+2025/11/23-13:21:33.025 1f8d8 Delete type=0 #3
+2025/11/23-13:21:48.234 1f8d8 Level-0 table #7: started
+2025/11/23-13:21:48.238 1f8d8 Level-0 table #7: 59823 bytes OK
+2025/11/23-13:21:48.239 1f8d8 Delete type=0 #4
+2025/11/23-13:23:09.098 1f8d8 Level-0 table #9: started
+2025/11/23-13:23:09.103 1f8d8 Level-0 table #9: 25751 bytes OK
+2025/11/23-13:23:09.105 1f8d8 Delete type=0 #6
+2025/11/23-13:24:11.374 1f8d8 Level-0 table #11: started
+2025/11/23-13:24:11.379 1f8d8 Level-0 table #11: 71932 bytes OK
+2025/11/23-13:24:11.381 1f8d8 Delete type=0 #8
